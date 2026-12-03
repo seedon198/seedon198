@@ -1,6 +1,6 @@
 <img src="/assets/articuno.png" width="120" /><img src="/assets/zapdos.png" width="120" /><img src="/assets/moltres.png" width="120" /><img src="/assets/lugia.png" width="120" /><img src="/assets/ho-oh.png" width="120" /><img src="/assets/entei.png" width="120" /><img src="/assets/mewtwo.png" width="120" />
 
-<p align="center">Finding weaknesses in systems. Building tools to expose them. Engineering ways to understand them.</p>
+<h3 align="center">Finding weaknesses in systems.<br>Building tools to expose them.<br>Engineering ways to understand them.</h3>
 
 ## Social
 
