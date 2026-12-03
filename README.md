@@ -68,6 +68,6 @@
 
 *"The reasonable man adapts himself to the world: the unreasonable one persists in trying to adapt the world to himself. Therefore all progress depends on the unreasonable man."*
 
-*- George Bernard Shaw*
+<p align="right"><i>- George Bernard Shaw</i></p>
 
 <p align="center">⭐ <b>Found my work useful? Star the repositories! I don't drink coffee.</b></p>
