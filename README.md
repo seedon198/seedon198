@@ -61,10 +61,14 @@ Building tools and methodologies to advance security.
 
 ## Focus
 
-- Security Tooling & Automation
-- Secure Kernel Development
-- Hardware Security Research
-- Security Training
+<table>
+<tr>
+<td align="center" width="220"><b>Security Tooling &amp; Automation</b></td>
+<td align="center" width="220"><b>Secure Kernel Development</b></td>
+<td align="center" width="220"><b>Hardware Security Research</b></td>
+<td align="center" width="220"><b>Security Training</b></td>
+</tr>
+</table>
 
 ---
 
