@@ -2,8 +2,6 @@
 
 Building tools and methodologies to advance security.
 
----
-
 ## Social
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seedon)
@@ -14,23 +12,19 @@ Building tools and methodologies to advance security.
 [![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://www.hackthebox.com/)
 [![Website](https://img.shields.io/badge/Website-0A84FF?style=for-the-badge&logo=globe&logoColor=white)](https://hexguard.net)
 
----
-
 ## Stack
 
 [![Languages](https://skillicons.dev/icons?i=py,rust,c,cpp,bash,arduino,raspberrypi,kali,linux,docker,git,sqlite,redis,nginx,vscode&theme=dark)](https://hw101.me)
-
----
 
 ## Recognition
 
 | Conference | Venue | Event Dates | Tool | Talk |
 |:--|:--|:--|:--|:--|
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/blackhat-asia-dark.png"><img src="assets/logos/blackhat-asia-light.png" alt="Black Hat Asia 2027" width="150"></picture> | Marina Bay Sands, Singapore 🇸🇬 | Feb 28 – Mar 3, 2027 | **Farsight** | ![Upcoming](https://img.shields.io/badge/status-upcoming-blue?style=flat-square) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/blackhat-europe-dark.png"><img src="assets/logos/blackhat-europe-light.png" alt="Black Hat Europe 2026" width="150"></picture><br>| ExCeL London, UK 🇬🇧 | Dec 7 – 10, 2026 | **Cloudrift** | [Cloud Security Exposure & Trust Mapping Engine](https://blackhat.com/europe/arsenal/schedule/#cloudrift-cloud-security-exposure--trust-mapping-engine-55814) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/blackhat-sector-dark.png"><img src="assets/logos/blackhat-sector-light.png" alt="SecTor" width="85"></picture><br>| Metro Toronto Convention Centre, Canada 🇨🇦 | Oct 6 – 8, 2026 | **Cloudrift** | [Cloud Security Exposure & Trust Mapping Engine](https://blackhat.com/sector/arsenal/schedule/#cloudrift-cloud-security-exposure-amp-trust-mapping-engine-54871) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/defcon-dark.png"><img src="assets/logos/defcon-light.png" alt="DEF CON" width="130"></picture><br>| Las Vegas Convention Center, USA 🇺🇸 | Aug 6 – 9, 2026 (talk: Aug 7) | **Farsight** | [Turning OSINT into Actionable Attack Surface Intelligence](https://www.appsecvillage.com/events/dc-2026/farsight-turning-osint-into-actionable-attack-surface-intelligence-1206456) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/blackhat-sector-dark.png"><img src="assets/logos/blackhat-sector-light.png" alt="SecTor" width="85"></picture><br>| Metro Toronto Convention Centre, Canada 🇨🇦 | Sep 30 – Oct 2, 2025 | **Farsight** | [CLI-Based Recon and Threat Intelligence Framework](https://blackhat.com/sector/arsenal/schedule/index.html#farsight-cli-based-recon-and-threat-intelligence-framework-47707) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/blackhat-europe-dark.png"><img src="assets/logos/blackhat-europe-light.png" alt="Black Hat Europe 2026" width="150"></picture>| ExCeL London, UK 🇬🇧 | Dec 7 – 10, 2026 | **Cloudrift** | [Cloud Security Exposure & Trust Mapping Engine](https://blackhat.com/europe/arsenal/schedule/#cloudrift-cloud-security-exposure--trust-mapping-engine-55814) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/blackhat-sector-dark.png"><img src="assets/logos/blackhat-sector-light.png" alt="SecTor" width="85"></picture>| Metro Toronto Convention Centre, Canada 🇨🇦 | Oct 6 – 8, 2026 | **Cloudrift** | [Cloud Security Exposure & Trust Mapping Engine](https://blackhat.com/sector/arsenal/schedule/#cloudrift-cloud-security-exposure-amp-trust-mapping-engine-54871) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/defcon-dark.png"><img src="assets/logos/defcon-light.png" alt="DEF CON" width="130"></picture>| Las Vegas Convention Center, USA 🇺🇸 | Aug 6 – 9, 2026 (talk: Aug 7) | **Farsight** | [Turning OSINT into Actionable Attack Surface Intelligence](https://www.appsecvillage.com/events/dc-2026/farsight-turning-osint-into-actionable-attack-surface-intelligence-1206456) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/blackhat-sector-dark.png"><img src="assets/logos/blackhat-sector-light.png" alt="SecTor" width="85"></picture>| Metro Toronto Convention Centre, Canada 🇨🇦 | Sep 30 – Oct 2, 2025 | **Farsight** | [CLI-Based Recon and Threat Intelligence Framework](https://blackhat.com/sector/arsenal/schedule/index.html#farsight-cli-based-recon-and-threat-intelligence-framework-47707) |
 
 <div align="center">
 
@@ -57,8 +51,6 @@ Building tools and methodologies to advance security.
 
 </div>
 
----
-
 ## Focus
 
 <table>
@@ -69,8 +61,6 @@ Building tools and methodologies to advance security.
 <td align="center" width="220"><b>Security Training</b></td>
 </tr>
 </table>
-
----
 
 *"The reasonable man adapts himself to the world: the unreasonable one persists in trying to adapt the world to himself. Therefore all progress depends on the unreasonable man."*
 
