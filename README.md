@@ -62,7 +62,7 @@
 <td align="center" width="220"><b>Security Tooling &amp; Automation</b></td>
 <td align="center" width="220"><b>Secure Kernel Development</b></td>
 <td align="center" width="220"><b>Hardware Security Research</b></td>
-<td align="center" width="220"><b>Security Training</b></td>
+<td align="center" width="220"><b>Security Training &amp; Education</b></td>
 </tr>
 </table>
 
