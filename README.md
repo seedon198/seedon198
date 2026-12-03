@@ -32,26 +32,30 @@ Building tools and methodologies to advance security.
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/defcon-dark.png"><img src="assets/logos/defcon-light.png" alt="DEF CON" width="130"></picture><br>| Las Vegas Convention Center, USA 🇺🇸 | Aug 6 – 9, 2026 (talk: Aug 7) | **Farsight** | [Turning OSINT into Actionable Attack Surface Intelligence](https://www.appsecvillage.com/events/dc-2026/farsight-turning-osint-into-actionable-attack-surface-intelligence-1206456) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/blackhat-sector-dark.png"><img src="assets/logos/blackhat-sector-light.png" alt="SecTor" width="85"></picture><br>| Metro Toronto Convention Centre, Canada 🇨🇦 | Sep 30 – Oct 2, 2025 | **Farsight** | [CLI-Based Recon and Threat Intelligence Framework](https://blackhat.com/sector/arsenal/schedule/index.html#farsight-cli-based-recon-and-threat-intelligence-framework-47707) |
 
-**Other conferences**
+<div align="center">
+
+<b>Other conferences</b>
 
 <table>
 <tr>
-<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/bsides-cdmx-dark.png"><img src="assets/logos/bsides-cdmx-light.png" alt="B|Sides CDMX" width="130"></picture></td>
-<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/bsdies-assh0les-dark.png"><img src="assets/logos/bsdies-assh0les-light.png" alt="B|Sides Ahmedabad" width="110"></picture></td>
-<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/cocon-16-dark.png"><img src="assets/logos/cocon-16-light.png" alt="C0C0N" width="120"></picture></td>
-<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/seasides-dark.png"><img src="assets/logos/seasides-light.png" alt="Seasides" width="88"></picture></td>
-<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/redteam-summit-dark.png"><img src="assets/logos/redteam-summit-light.png" alt="Red Team Summit" width="130"></picture></td>
 <td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/appsecvillage-dark.png"><img src="assets/logos/appsecvillage-light.png" alt="AppSec Village" width="75"></picture></td>
+<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/bsides-cdmx-dark.png"><img src="assets/logos/bsides-cdmx-light.png" alt="B|Sides CDMX" width="130"></picture></td>
+<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/seasides-dark.png"><img src="assets/logos/seasides-light.png" alt="Seasides" width="88"></picture></td>
+<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/cocon-16-dark.png"><img src="assets/logos/cocon-16-light.png" alt="C0C0N" width="120"></picture></td>
+<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/redteam-summit-dark.png"><img src="assets/logos/redteam-summit-light.png" alt="Red Team Summit" width="130"></picture></td>
+<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/bsdies-assh0les-dark.png"><img src="assets/logos/bsdies-assh0les-light.png" alt="B|Sides Ahmedabad" width="110"></picture></td>
 </tr>
 <tr>
-<td align="center" valign="top"><sub>B|Sides CDMX · Mexico City</sub></td>
-<td align="center" valign="top"><sub>B|Sides Ahmedabad · India</sub></td>
-<td align="center" valign="top"><sub>C0C0N · India</sub></td>
-<td align="center" valign="top"><sub>Seasides · India</sub></td>
-<td align="center" valign="top"><sub>Red Team Summit · Kerala</sub></td>
 <td align="center" valign="top"><sub>AppSec Village · DEF CON</sub></td>
+<td align="center" valign="top"><sub>B|Sides CDMX · Mexico City</sub></td>
+<td align="center" valign="top"><sub>Seasides · India</sub></td>
+<td align="center" valign="top"><sub>C0C0N · India</sub></td>
+<td align="center" valign="top"><sub>Red Team Summit · Kerala</sub></td>
+<td align="center" valign="top"><sub>B|Sides Ahmedabad · India</sub></td>
 </tr>
 </table>
+
+</div>
 
 ---
 
