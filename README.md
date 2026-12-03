@@ -47,8 +47,7 @@ Building tools and methodologies to advance security.
 - Security Tooling & Automation
 - Secure Kernel Development
 - Hardware Security Research
-- Firmware Reverse Engineering
-- Offensive Security & Vulnerability Research
+- Security Training
 
 ---
 
