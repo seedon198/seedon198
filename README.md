@@ -70,4 +70,4 @@
 
 *- George Bernard Shaw*
 
-⭐ **Found my work useful? Star the repositories! I don't drink coffee.**
+<p align="center">⭐ <b>Found my work useful? Star the repositories! I don't drink coffee.</b></p>
