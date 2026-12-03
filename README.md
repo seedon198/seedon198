@@ -20,7 +20,7 @@
 
 [![Languages](https://skillicons.dev/icons?i=py,rust,c,cpp,bash,arduino,raspberrypi,kali,linux,docker,git,sqlite,redis,nginx,vscode&theme=dark)](https://hw101.me)
 
-## Recognition
+## Talks
 
 | Conference | Venue | Event Dates | Tool | Talk |
 |:--|:--|:--|:--|:--|
