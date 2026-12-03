@@ -51,7 +51,7 @@ Building tools and methodologies to advance security.
 <td align="center" valign="top"><sub>Goa, India</sub></td>
 <td align="center" valign="top"><sub>Kochi, India</sub></td>
 <td align="center" valign="top"><sub>Kochi, Kerala</sub></td>
-<td align="center" valign="top"><sub>Baniya, India</sub></td>
+<td align="center" valign="top"><sub>Ahmedabad, India</sub></td>
 </tr>
 </table>
 
