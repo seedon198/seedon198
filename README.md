@@ -34,12 +34,20 @@ Building tools and methodologies to advance security.
 
 **Other conferences**
 
-<table><tr>
-<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/bsides-cdmx-dark.png"><img src="assets/logos/bsides-cdmx-light.png" alt="B|Sides CDMX" width="130"></picture><br><sub>B|Sides CDMX · Mexico City</sub></td>
-<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/cocon-16-dark.png"><img src="assets/logos/cocon-16-light.png" alt="C0C0N" width="120"></picture><br><sub>C0C0N · India</sub></td>
-<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/seasides-dark.png"><img src="assets/logos/seasides-light.png" alt="Seasides" width="88"></picture><br><sub>Seasides · India</sub></td>
-<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/appsecvillage-dark.png"><img src="assets/logos/appsecvillage-light.png" alt="AppSec Village" width="75"></picture><br><sub>AppSec Village · DEF CON</sub></td>
-</tr></table>
+<table>
+<tr>
+<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/bsides-cdmx-dark.png"><img src="assets/logos/bsides-cdmx-light.png" alt="B|Sides CDMX" width="130"></picture></td>
+<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/cocon-16-dark.png"><img src="assets/logos/cocon-16-light.png" alt="C0C0N" width="120"></picture></td>
+<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/seasides-dark.png"><img src="assets/logos/seasides-light.png" alt="Seasides" width="88"></picture></td>
+<td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/appsecvillage-dark.png"><img src="assets/logos/appsecvillage-light.png" alt="AppSec Village" width="75"></picture></td>
+</tr>
+<tr>
+<td align="center" valign="top"><sub>B|Sides CDMX · Mexico City</sub></td>
+<td align="center" valign="top"><sub>C0C0N · India</sub></td>
+<td align="center" valign="top"><sub>Seasides · India</sub></td>
+<td align="center" valign="top"><sub>AppSec Village · DEF CON</sub></td>
+</tr>
+</table>
 
 ---
 
