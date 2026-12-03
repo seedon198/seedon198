@@ -46,12 +46,12 @@ Building tools and methodologies to advance security.
 <td align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/bsdies-assh0les-dark.png"><img src="assets/logos/bsdies-assh0les-light.png" alt="B|Sides Ahmedabad" width="110"></picture></td>
 </tr>
 <tr>
-<td align="center" valign="top"><sub>AppSec Village · DEF CON</sub></td>
-<td align="center" valign="top"><sub>B|Sides CDMX · Mexico City</sub></td>
-<td align="center" valign="top"><sub>Seasides · India</sub></td>
-<td align="center" valign="top"><sub>C0C0N · India</sub></td>
-<td align="center" valign="top"><sub>Red Team Summit · Kerala</sub></td>
-<td align="center" valign="top"><sub>B|Sides Ahmedabad · India</sub></td>
+<td align="center" valign="top"><sub>Las Vegas, USA</sub></td>
+<td align="center" valign="top"><sub>Mexico City, Mexico</sub></td>
+<td align="center" valign="top"><sub>Goa, India</sub></td>
+<td align="center" valign="top"><sub>Kochi, India</sub></td>
+<td align="center" valign="top"><sub>Kochi, Kerala</sub></td>
+<td align="center" valign="top"><sub>Baniya, India</sub></td>
 </tr>
 </table>
 
